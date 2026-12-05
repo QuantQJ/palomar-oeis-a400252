@@ -1,0 +1,5 @@
+info: OeisA400252/Proof.lean:468:0: 'A400252.a_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OeisA400252/Proof.lean:469:0: 'A400252.records' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Verify.lean:98:0: 'Verify.A400252_records' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Verify.lean:99:0: 'Verify.solution_records' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Verify.lean:100:0: 'OeisA400252.records' depends on axioms: [propext, Classical.choice, Quot.sound]

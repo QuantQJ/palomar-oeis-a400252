@@ -1,0 +1,5 @@
+source lean-verified/Proofs/A400252.lean 465 lines -> OeisA400252/Proof.lean | identical after undoing the port: True
+ported files that differ from source after undoing the port: []
+.lean files: 8 | without module header: [] | over 10,000 lines: [] | longest: 469 lines
+Challenge.lean: 70 lines, 3225 bytes
+keyword hits outside comments: [('Challenge.lean', 'sorry')]

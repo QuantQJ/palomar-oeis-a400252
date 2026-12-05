@@ -1,0 +1,127 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+
+project:
+  name: "Positions of the records of OEIS A400252 (2-adic valuation of A380459): 1, 2^j (j >= 1), 3^r (r >= 3)"
+  description: >-
+    OEIS A400252 is a(n) = the exponent of the highest power of 2 dividing A380459(n),
+    where A380459(n) = Product_{d|n} A276086(n/d)^A349394(d), A276086 is the primorial
+    base exp-function and A349394(p^e) = p^(e-1) for prime powers and 0 otherwise. The
+    formalization proves that, for n >= 1, a(n) is larger than every earlier term a(1),
+    ..., a(n-1) if and only if n = 1, or n = 2^j with j >= 1, or n = 3^r with r >= 3.
+    This answers yes to the question in the entry, "Does A006899\{3, 9} give the
+    positions of records in this sequence?" (A006899: numbers of the form 2^i or 3^j),
+    with records read as strict records.
+  authors:
+    - "James Campbell Ross Stuart Kerr"
+  license: "Apache-2.0"
+  responsible_maintainers:
+    - "James Campbell Ross Stuart Kerr"
+
+classification:
+  arxiv: ["math.NT"]
+  msc2020: ["11A25", "11A63", "11B83"]
+
+sources:
+  - title: "OEIS A400252: The exponent of the highest power of 2 dividing A380459(n) (sequence, and the question in its comments)"
+    authors:
+      - "Antti Karttunen"
+    contributors:
+      - name: "Antti Karttunen"
+        role: "problem-proposer"
+    id: "https://oeis.org/A400252"
+    type: "other"
+    location: "https://oeis.org/A400252, comments section"
+    relationship: "formalizes"
+    note: >-
+      Type: OEIS entry. The entry asks, without an answer: "Question: Does A006899\{3,
+      9} give the positions of records in this sequence?" (read on 2026-12-05; the
+      comment is unsigned and was added by the author of the entry on Sep 22 2026).
+      The Lean theorem is the affirmative answer; the proof is the Lean proof in this
+      repository.
+
+related_formalizations:
+  - id: "https://github.com/QuantQJ/oeis-proofs/tree/480dcbe0bea4445db630804f579a7ce58700ba2e/lean-verified"
+    relationship: "adapts"
+    note: >-
+      Source of the proof, by the same author. OeisA400252/Proof.lean is
+      lean-verified/Proofs/A400252.lean of that repository at the commit linked,
+      ported to Lean's module system with no change to statements or proofs
+      (PORTING.md). A written argument by the author for this statement is
+      A400252-records/README.md in that repository. It is not a comment of the OEIS
+      entry.
+
+status:
+  scope: >-
+    One theorem: the characterization of the positions of the strict records, for all n
+    >= 1. Nothing is stated about the values of the records beyond what the proof uses,
+    or about the companion sequence A400253.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+  main_results:
+    - declaration: "OeisA400252.records"
+      file: "Solution.lean"
+      sorry_count: 0
+      axioms:
+        - propext
+        - Classical.choice
+        - Quot.sound
+      comparator_config: "comparator.json"
+
+automation:
+  methods:
+    - method: "agent"
+      models: ["OpenAI Codex (model version not recorded)", "Claude (via Claude Code)"]
+      framework: "n/a"
+      tool_setup: "AI coding agents working in a local Lean 4 / Mathlib checkout, directed by the author; the port to Lean's module system and the Challenge/Solution packaging were also done by an AI coding agent"
+      cost:
+        wall_time: "not tracked"
+        spend_usd: "not tracked"
+        hardware: "local machine"
+      prompting_notes: "n/a"
+  spend_usd: "not tracked"
+  notes: >-
+    A mix of human direction and AI agents. The Lean proof was written by AI
+    coding agents and compiled locally. No written proof of this statement is
+    an approved comment of the OEIS entry.
+
+fidelity:
+  divergences: >-
+    (1) "Records" is read as strict records: n is a record position when a(m) < a(n) for
+    all 1 <= m < n, so n = 1 is one. (2) The set A006899\{3, 9} of the question is
+    written out as n = 1, or n = 2^j with j >= 1, or n = 3^r with r >= 3. (3) A276086 is
+    defined by the PARI program printed in the entries A380459 and A400252 (repeated
+    division by successive primes), not from its name line "Primorial base
+    exp-function"; that the program computes the primorial base exp-function is not
+    proved in Lean. (4) A349394 is defined by the first clause of its name line ("a(p^e)
+    = p^(e-1) for prime powers, a(n) = 0 for all other n"); the second clause (a
+    Dirichlet convolution) is not used. (5) A380459 is the name line Product_{d|n}
+    A276086(n/d)^A349394(d). The proof module uses the form of the PARI program,
+    Product_{d|n} A276086(d)^A349394(n/d); Solution.lean and Verify.lean prove that the
+    two are equal.
+
+review:
+  status: "self-assessed"
+  reviewers:
+    - "none"
+  notes: >-
+    No written proof of this statement has been reviewed or approved by OEIS editors.
+    The Lean statement has not been reviewed by a third party. Mechanical checks by the
+    author's tools are recorded in verification/: full build, axioms of the theorem,
+    keyword search, check of the port, and comparison of the elaborated Challenge and
+    Solution statements. Comparator was not run locally.
+
+alignment:
+  namespace: "OeisA400252"
+  statements:
+    - source: "OEIS A400252, comments section, question of the author"
+      lean: "OeisA400252.records"
+      module: "Solution"
+      status: "proved"
+      note: "Strict records; the set A006899 minus {3, 9} written out; see fidelity.divergences."
+
+acknowledgements: "Mathlib; the OEIS and its editors; Antti Karttunen for the sequence and the question."

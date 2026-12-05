@@ -1,0 +1,77 @@
+⚠ [9047/9057] Built Challenge (13s)
+warning: Challenge.lean:33:5: Variable name `h` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _h
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Challenge.lean:66:8: declaration uses `sorry`
+⚠ [9049/9057] Built Statements (13s)
+warning: Statements.lean:27:5: Variable name `h` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _h
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [9051/9057] Built OeisA400252.Proof (14s)
+warning: OeisA400252/Proof.lean:27:5: Variable name `h` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _h
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: OeisA400252/Proof.lean:60:34: `Nat.infinite_setOf_prime` has been deprecated: Use `Nat.infinite_setOfPred_prime` instead
+
+Hint: Replace the deprecated name:
+  Nat.infinite_setOfP̲r̲e̲d̲_prime
+warning: OeisA400252/Proof.lean:100:22: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: OeisA400252/Proof.lean:104:6: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: OeisA400252/Proof.lean:113:4: `Finsupp.finset_sum_apply` has been deprecated: Use `Finsupp.finsetSum_apply` instead
+
+Hint: Replace the deprecated name:
+  Finsupp.finset_̵s̵S̲um_apply
+info: OeisA400252/Proof.lean:468:0: 'A400252.a_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OeisA400252/Proof.lean:469:0: 'A400252.records' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [9052/9057] Built OeisA400252 (4.3s)
+⚠ [9054/9057] Built Solution (4.3s)
+warning: Solution.lean:40:5: Variable name `h` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _h
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Solution.lean:84:30: `dif_neg` has been deprecated: Use `dite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵n̵e̵g̵d̲i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Solution.lean:84:41: `dif_neg` has been deprecated: Use `dite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵n̵e̵g̵d̲i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+⚠ [9056/9057] Built Verify (4.1s)
+warning: Verify.lean:33:47: `dif_neg` has been deprecated: Use `dite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵n̵e̵g̵d̲i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Verify.lean:33:58: `dif_neg` has been deprecated: Use `dite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵n̵e̵g̵d̲i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Verify.lean:70:51: `dif_neg` has been deprecated: Use `dite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵n̵e̵g̵d̲i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Verify.lean:70:62: `dif_neg` has been deprecated: Use `dite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵n̵e̵g̵d̲i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+info: Verify.lean:98:0: 'Verify.A400252_records' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Verify.lean:99:0: 'Verify.solution_records' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Verify.lean:100:0: 'OeisA400252.records' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (9057 jobs).
