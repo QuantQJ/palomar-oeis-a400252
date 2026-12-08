@@ -43,6 +43,11 @@ The Lean proof was written by AI coding agents directed by the author, James Cam
 locally. It has not been reviewed by a third party, and no written proof of the statement is an
 approved comment of the OEIS entry.
 
+## Feedback
+
+- If you know an earlier statement, proof or formalization of a result here, please [open an issue](https://github.com/QuantQJ/palomar-oeis-a400252/issues/new) with the reference.
+- Reports of an error, a gap in a proof, or a statement that does not say what this README claims are welcome the same way.
+
 ## Licence
 
 Apache-2.0 (`LICENSE`).
